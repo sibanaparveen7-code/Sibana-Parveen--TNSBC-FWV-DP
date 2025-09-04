@@ -1,0 +1,198 @@
+<style>
+/* Navigation bar */
+.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px;
+    color: rgba(241, 240, 124, 0.938);
+    font-style: oblique;
+    background-attachment: fixed;
+    border: 1px solid white;
+    margin: 15px 0px 50px;
+    background-color: rgb(18, 149, 158);
+}
+
+.about-right {
+    position: absolute;
+    z-index: 2;
+    padding: 0px;
+    right: 150px;
+    color: rgb(218, 231, 30);
+    font-size: 18px;
+    margin: 0px;
+    top: 18px;
+}
+
+.profile-right {
+    position: absolute;
+    z-index: 2;
+    padding: 0px;
+    right: 250px;
+    color: rgb(213, 235, 23);
+    font-size: 18px;
+    margin: 0px;
+    top: 18px;
+}
+
+.home-right {
+    position: absolute;
+    z-index: 2;
+    padding: 0px;
+    right: 350px;
+    color: rgb(218, 231, 30);
+    font-size: 18px;
+    margin: 0px;
+    top: 18px;
+}
+
+.contact {
+    position: absolute;
+    z-index: 2;
+    padding: 0px;
+    right: 40px;
+    color: rgb(229, 233, 33);
+    font-size: 18px;
+    margin: 0px;
+    top: 18px;
+}
+</style>
+
+<style>
+/* Hello Section */
+.hellostyle {
+    position: relative;
+    z-index: 4;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: 1px solid rgb(88, 233, 209);
+    padding: 100px;
+    margin: 0;
+    background-color: rgb(50, 233, 218);
+    height: 350px;
+    bottom: 53px;
+}
+
+.para {
+    color: white;
+}
+
+.work {
+    position: absolute;
+    z-index: 4;
+    left: 580px;
+    bottom: 100px;
+    text-align: center;
+    border: 1px solid white;
+    background-color: white;
+    padding: 10px;
+    width: 150px;
+    border-radius: 2px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+</style>
+
+<style>
+/* About Section */
+.image {
+    display: flex;
+    justify-content: center;
+}
+.student {
+    text-align: center;
+    padding: 5px;
+}
+</style>
+
+<style>
+/* Projects Section */
+.project {
+    display: flex;
+    position: relative;
+    z-index: 4;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: 1px solid rgb(219, 211, 211);
+    padding: 100px;
+    margin: 0;
+    background-color: rgb(219, 207, 207);
+    height: 350px;
+}
+
+.project1 {
+    position: absolute;
+    z-index: 4;
+    top: 30px;
+    right: 590px;
+}
+
+.pro1,
+.pro2,
+.pro3 {
+    position: absolute;
+    z-index: 4;
+    margin: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 15px;
+    width: 280px;
+    bottom: 260px;
+    text-align: center;
+    background-color: #ccc;
+    box-shadow: 2px 2px 5px #020c0a;
+}
+
+.pro1 {
+    left: 100px;
+}
+
+.pro2 {
+    left: 500px;
+}
+
+.pro3 {
+    left: 900px;
+}
+</style>
+
+<style>
+/* Contact Section */
+.contact2 {
+    position: absolute;
+    z-index: 4;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: 1px solid #fff;
+    padding: 10px;
+    margin: 10px;
+    background-color: #fff;
+    height: 350px;
+    width: 100%;
+    top: 1420px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 300px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+    margin: 5px 0;
+}
+
+input[type="submit"] {
+    width: 120px;
+    background-color: rgb(18, 127, 131);
+    color: white;
+    padding: 14px 20px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+input[type="submit"]:hover {
+    background-color: #ccc;
+}
+</style>
